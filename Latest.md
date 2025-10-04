@@ -1,49 +1,49 @@
 # Latest Autobuilds
 
-[linux64-gpl-7.1](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-03-17-55/ffmpeg-n7.1.2-5-g8f77695e65-linux64-gpl-7.1.tar.xz)
+[linux64-gpl-7.1](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-04-17-53/ffmpeg-n7.1.2-5-g8f77695e65-linux64-gpl-7.1.tar.xz)
 
-[linux64-gpl-8.0](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-03-17-55/ffmpeg-n8.0-16-gd8605a6b55-linux64-gpl-8.0.tar.xz)
+[linux64-gpl-8.0](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-04-17-53/ffmpeg-n8.0-16-gd8605a6b55-linux64-gpl-8.0.tar.xz)
 
-[linux64-gpl-shared-7.1](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-03-17-55/ffmpeg-n7.1.2-5-g8f77695e65-linux64-gpl-shared-7.1.tar.xz)
+[linux64-gpl-shared-7.1](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-04-17-53/ffmpeg-n7.1.2-5-g8f77695e65-linux64-gpl-shared-7.1.tar.xz)
 
-[linux64-gpl-shared-8.0](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-03-17-55/ffmpeg-n8.0-16-gd8605a6b55-linux64-gpl-shared-8.0.tar.xz)
+[linux64-gpl-shared-8.0](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-04-17-53/ffmpeg-n8.0-16-gd8605a6b55-linux64-gpl-shared-8.0.tar.xz)
 
-[linux64-gpl-shared](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-03-17-55/ffmpeg-N-121299-gab7d1c64c9-linux64-gpl-shared.tar.xz)
+[linux64-gpl-shared](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-04-17-53/ffmpeg-N-121328-ge05f8acabf-linux64-gpl-shared.tar.xz)
 
-[linux64-gpl](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-03-17-55/ffmpeg-N-121299-gab7d1c64c9-linux64-gpl.tar.xz)
+[linux64-gpl](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-04-17-53/ffmpeg-N-121328-ge05f8acabf-linux64-gpl.tar.xz)
 
-[linuxarm64-gpl-7.1](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-03-17-55/ffmpeg-n7.1.2-5-g8f77695e65-linuxarm64-gpl-7.1.tar.xz)
+[linuxarm64-gpl-7.1](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-04-17-53/ffmpeg-n7.1.2-5-g8f77695e65-linuxarm64-gpl-7.1.tar.xz)
 
-[linuxarm64-gpl-8.0](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-03-17-55/ffmpeg-n8.0-16-gd8605a6b55-linuxarm64-gpl-8.0.tar.xz)
+[linuxarm64-gpl-8.0](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-04-17-53/ffmpeg-n8.0-16-gd8605a6b55-linuxarm64-gpl-8.0.tar.xz)
 
-[linuxarm64-gpl-shared-7.1](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-03-17-55/ffmpeg-n7.1.2-5-g8f77695e65-linuxarm64-gpl-shared-7.1.tar.xz)
+[linuxarm64-gpl-shared-7.1](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-04-17-53/ffmpeg-n7.1.2-5-g8f77695e65-linuxarm64-gpl-shared-7.1.tar.xz)
 
-[linuxarm64-gpl-shared-8.0](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-03-17-55/ffmpeg-n8.0-16-gd8605a6b55-linuxarm64-gpl-shared-8.0.tar.xz)
+[linuxarm64-gpl-shared-8.0](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-04-17-53/ffmpeg-n8.0-16-gd8605a6b55-linuxarm64-gpl-shared-8.0.tar.xz)
 
-[linuxarm64-gpl-shared](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-03-17-55/ffmpeg-N-121299-gab7d1c64c9-linuxarm64-gpl-shared.tar.xz)
+[linuxarm64-gpl-shared](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-04-17-53/ffmpeg-N-121328-ge05f8acabf-linuxarm64-gpl-shared.tar.xz)
 
-[linuxarm64-gpl](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-03-17-55/ffmpeg-N-121299-gab7d1c64c9-linuxarm64-gpl.tar.xz)
+[linuxarm64-gpl](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-04-17-53/ffmpeg-N-121328-ge05f8acabf-linuxarm64-gpl.tar.xz)
 
-[win64-gpl-7.1](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-03-17-55/ffmpeg-n7.1.2-5-g8f77695e65-win64-gpl-7.1.zip)
+[win64-gpl-7.1](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-04-17-53/ffmpeg-n7.1.2-5-g8f77695e65-win64-gpl-7.1.zip)
 
-[win64-gpl-8.0](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-03-17-55/ffmpeg-n8.0-16-gd8605a6b55-win64-gpl-8.0.zip)
+[win64-gpl-8.0](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-04-17-53/ffmpeg-n8.0-16-gd8605a6b55-win64-gpl-8.0.zip)
 
-[win64-gpl-shared-7.1](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-03-17-55/ffmpeg-n7.1.2-5-g8f77695e65-win64-gpl-shared-7.1.zip)
+[win64-gpl-shared-7.1](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-04-17-53/ffmpeg-n7.1.2-5-g8f77695e65-win64-gpl-shared-7.1.zip)
 
-[win64-gpl-shared-8.0](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-03-17-55/ffmpeg-n8.0-16-gd8605a6b55-win64-gpl-shared-8.0.zip)
+[win64-gpl-shared-8.0](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-04-17-53/ffmpeg-n8.0-16-gd8605a6b55-win64-gpl-shared-8.0.zip)
 
-[win64-gpl-shared](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-03-17-55/ffmpeg-N-121299-gab7d1c64c9-win64-gpl-shared.zip)
+[win64-gpl-shared](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-04-17-53/ffmpeg-N-121328-ge05f8acabf-win64-gpl-shared.zip)
 
-[win64-gpl](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-03-17-55/ffmpeg-N-121299-gab7d1c64c9-win64-gpl.zip)
+[win64-gpl](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-04-17-53/ffmpeg-N-121328-ge05f8acabf-win64-gpl.zip)
 
-[winarm64-gpl-7.1](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-03-17-55/ffmpeg-n7.1.2-5-g8f77695e65-winarm64-gpl-7.1.zip)
+[winarm64-gpl-7.1](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-04-17-53/ffmpeg-n7.1.2-5-g8f77695e65-winarm64-gpl-7.1.zip)
 
-[winarm64-gpl-8.0](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-03-17-55/ffmpeg-n8.0-16-gd8605a6b55-winarm64-gpl-8.0.zip)
+[winarm64-gpl-8.0](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-04-17-53/ffmpeg-n8.0-16-gd8605a6b55-winarm64-gpl-8.0.zip)
 
-[winarm64-gpl-shared-7.1](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-03-17-55/ffmpeg-n7.1.2-5-g8f77695e65-winarm64-gpl-shared-7.1.zip)
+[winarm64-gpl-shared-7.1](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-04-17-53/ffmpeg-n7.1.2-5-g8f77695e65-winarm64-gpl-shared-7.1.zip)
 
-[winarm64-gpl-shared-8.0](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-03-17-55/ffmpeg-n8.0-16-gd8605a6b55-winarm64-gpl-shared-8.0.zip)
+[winarm64-gpl-shared-8.0](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-04-17-53/ffmpeg-n8.0-16-gd8605a6b55-winarm64-gpl-shared-8.0.zip)
 
-[winarm64-gpl-shared](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-03-17-55/ffmpeg-N-121299-gab7d1c64c9-winarm64-gpl-shared.zip)
+[winarm64-gpl-shared](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-04-17-53/ffmpeg-N-121328-ge05f8acabf-winarm64-gpl-shared.zip)
 
-[winarm64-gpl](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-03-17-55/ffmpeg-N-121299-gab7d1c64c9-winarm64-gpl.zip)
+[winarm64-gpl](https://github.com/Uranite/FFmpeg-Builds-SVT-AV1-PSY/releases/download/autobuild-2025-10-04-17-53/ffmpeg-N-121328-ge05f8acabf-winarm64-gpl.zip)
